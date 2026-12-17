@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Zero",
+  "description": "A 3D tactical first-person shooter with an interactive hangar lobby, customizable operators and weapons, four playable maps, AI bots, mobile touch controls, and live multiplayer rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
